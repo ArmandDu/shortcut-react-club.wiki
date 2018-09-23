@@ -3,7 +3,7 @@
 ## Usage
 In the same fashion as in HTML, you can combine your components to build a complex and flexible User Interface.
 
-In fact in React, if you have already nested HTML elements inside a component, you already composed components. (a HTML element in React(DOM) is just "builtin" component). Using custom components work just the same:
+In fact in React, if you have already nested HTML elements inside a component, you've already composed components (an HTML element in React(DOM) is just a "built-in" component). Using custom components works just the same:
 
 ```javascript
 //components/TodoList.js
@@ -12,7 +12,7 @@ import MyCheckBox from "./MyButton"
 import TodoItem from "./TodoItem"
 
 //We create components to avoid duplication
-//We combine components to make build more complex components
+//We combine components to build more complex components
 
 export class TodoList extends Component {
     render()  {
