@@ -5,7 +5,7 @@ A component is a reusable and custom element that will be mounted in the DOM.
 Components are like custom HTML elements.
 
 ## Core Concepts
- - each component has it's responsibility 
+ - each component has its responsibility 
  - by combining components you can build complex UIs
  - each component is simple to deal with
  - each component manages its own internal state
@@ -33,7 +33,7 @@ class AComponent extends React.Component {
         )
     }
 }
-//this is a functional component. It takes props and return something React can mount to the DOM
+//this is a functional component. It takes props and returns something React can mount to the DOM
 function MyComponent(props) {
     return (
         <div>
