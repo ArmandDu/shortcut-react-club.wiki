@@ -1,7 +1,7 @@
 # What is React.JS?
 
 [React](https://reactjs.org/) is a small JavaScript Library made to build User Interfaces (UI).
-Use with [ReactDOM](https://www.npmjs.com/package/react-dom) and you can create robust Web User Interfaces.
+Use it with [ReactDOM](https://www.npmjs.com/package/react-dom) and you can create robust Web User Interfaces.
 
 ## Core Concepts
 
@@ -12,9 +12,9 @@ Use with [ReactDOM](https://www.npmjs.com/package/react-dom) and you can create 
 
 ## Usage
 
-To use React.Js, it is recommended to use ES6+ language and to configure your transpiler understand JSX syntax.
+To use React.Js, it is recommended to use ES6+ language and to configure your transpiler to understand JSX syntax.
 
-The easiest way to  start a new react project is to use [create-react-app](https://github.com/facebook/create-react-app)
+The easiest way to  start a new React project is to use [create-react-app](https://github.com/facebook/create-react-app)
 
 ```bash
 npx create-react-app my-app
