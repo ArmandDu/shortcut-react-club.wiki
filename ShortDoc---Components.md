@@ -11,7 +11,7 @@ Components are like custom HTML elements.
  - each component manages its own internal state
  - each component must start with a capital letter
 
-## How to
+## Usage
 
 ```javascript
 //app.js
