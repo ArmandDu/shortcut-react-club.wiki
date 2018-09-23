@@ -10,3 +10,33 @@ Use with [ReactDOM](https://www.npmjs.com/package/react-dom) and you can create 
 - It has a declarative approach
 - It is **Component** based
 
+## Usage
+
+To use React.Js, it is recommended to use ES6+ language and to configure your transpiler understand JSX syntax.
+
+The easiest way to  start a new react project is to use [create-react-app](https://github.com/facebook/create-react-app)
+
+```bash
+npx create-react-app my-app
+cd my-app
+rm -r src && mkdir src #start fresh
+<EDITOR> . 
+```
+
+```javascript
+//src/index.js
+import React, { Component } from "react";
+
+class App extends Component {
+    render() {
+        return (
+            <div>
+                I am a React Application
+            </div>
+        )
+    }
+}
+
+ReactDOM.render(<App />, document.getElementById('root'));
+
+```
