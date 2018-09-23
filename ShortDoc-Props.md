@@ -7,7 +7,7 @@ We can only pass data down to the component tree.
 - a prop is any JavaScript attribute passed down to a component
 - a prop can be any JavaScript value (a string, number, object, array, function, component, ...)
 - props are **readonly**, a component only reads or calls a prop, it never modifies it
-- whenever a prop change, React internally triggers a re-render of the component, keeping the DOM up to date
+- whenever a prop changes, React internally triggers a re-render of the component, keeping the DOM up to date
 
 ## Usage
 ```javascript
